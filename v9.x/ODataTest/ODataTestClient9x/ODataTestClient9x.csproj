@@ -21,7 +21,7 @@
     <PackageReference Include="Microsoft.OData.Edm" Version="9.0.0" />
     <PackageReference Include="Microsoft.Spatial" Version="9.0.0" />
     <PackageReference Include="System.ComponentModel.Annotations" Version="5.0.0" />
-    <PackageReference Include="System.Text.Json" Version="10.0.10" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
 
 </Project>
